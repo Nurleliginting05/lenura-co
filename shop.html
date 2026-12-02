@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop | LENURA.CO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="page">
+<h1 class="ptitle" id="shopTitle">Shop</h1>
+<div class="bar">
+  <input id="q" type="search" placeholder="Cari produk..." aria-label="Cari produk">
+  <select id="fCat" aria-label="Kategori"><option value="">Semua kategori</option></select>
+  <select id="fSize" aria-label="Ukuran"><option value="">Semua ukuran</option></select>
+  <select id="fColor" aria-label="Warna"><option value="">Semua warna</option></select>
+  <select id="sort" aria-label="Urutkan"><option value="">Urutkan</option><option value="low">Harga terendah</option><option value="high">Harga tertinggi</option></select>
+</div>
+<div class="grid" id="grid"></div>
+<p id="empty" class="emptybox" hidden>Tidak ada produk yang cocok.</p>
+</main>
+<div id="site-footer"></div>
+<script src="js/products.js"></script>
+<script src="js/config.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>
