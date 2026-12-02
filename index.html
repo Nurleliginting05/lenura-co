@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LENURA.CO | Wear Your Elegance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="intro">
+  <img class="i-logo" src="images/logo-gold.png" alt="LENURA.CO Since 2026">
+  <p class="i-tag">Wear your elegance.</p>
+  <p class="i-sub">Discover the art of timeless fashion.</p>
+  <button id="skip" class="skip">Skip intro</button>
+</div>
+
+<header class="top">
+  <a href="index.html" class="brand"><img src="images/logo-gold.png" alt="LENURA.CO"></a>
+  <nav id="nav">
+    <a href="index.html" class="on">Home</a><a href="collection.html">Collection</a><a href="shop.html">Shop</a>
+    <a href="lookbook.html">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+  </nav>
+  <div class="icons">
+    <a href="shop.html" aria-label="Cari">Cari</a><a href="shop.html#wishlist" aria-label="Wishlist">Wishlist</a>
+    <a href="cart.html" aria-label="Keranjang">Cart (<span class="cart-count">0</span>)</a>
+    <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="hero">
+  <div class="stage" id="stage"></div>
+  <div class="copy">
+    <h1>The art of<br>timeless style.</h1>
+    <p>Wear your elegance.</p>
+    <a class="btn" href="collection.html">Explore Collection</a>
+  </div>
+  <aside class="panel">
+    <small id="lookNo">Look 01</small>
+    <h2 id="lookTitle"></h2><em id="lookSub"></em>
+    <div id="lookItems"></div>
+  </aside>
+  <div class="ctl"><button id="prev" aria-label="Look sebelumnya">‹</button><button id="next" aria-label="Look berikutnya">›</button></div>
+</section>
+
+<section class="feat">
+  <h2>Produk unggulan</h2>
+  <div class="grid" id="featured"></div>
+</section>
+</main>
+
+<footer>
+  <img src="images/logo-gold.png" alt="LENURA.CO">
+  <p>Rajut feminin untuk gaya sehari-hari yang elegan.</p>
+  <nav><a href="collection.html">Collection</a><a href="shop.html">Shop</a><a href="lookbook.html">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <p><a data-ig href="#">Instagram</a> · <a data-wa href="#">WhatsApp</a></p>
+  <small>© 2026 LENURA.CO</small>
+</footer>
+<div id="toast" role="status"></div>
+
+<script src="js/products.js"></script>
+<script src="js/config.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
