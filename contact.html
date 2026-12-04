@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | LENURA.CO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="page ">
+<h1 class="ptitle">Contact</h1>
+<div class="cwrap">
+  <div class="cinfo2">
+    <h2>Hubungi kami</h2>
+    <p>WhatsApp<br><a id="cWa" href="#"></a></p>
+    <p>Instagram<br><a id="cIg" href="#"></a></p>
+    <p>Email<br><a id="cMail" href="#"></a></p>
+    <h2>Customer service</h2>
+    <p>Jam layanan:<br><span id="cHours"></span></p>
+    <p>Tanyakan ukuran, stok, atau status pesananmu. Kami balas secepatnya.</p>
+  </div>
+  <form id="cForm" novalidate>
+    <label>Nama<input id="name" autocomplete="name"><small class="err" id="nameErr"></small></label>
+    <label>Email<input id="email" type="email" autocomplete="email"><small class="err" id="emailErr"></small></label>
+    <label>Pesan<textarea id="message" rows="5"></textarea><small class="err" id="messageErr"></small></label>
+    <button class="btn dark" type="submit">Kirim pesan</button>
+    <p class="note">Formulir ini belum terhubung ke email atau database. Setelah diisi, pesannya dikirim lewat WhatsApp.</p>
+    <p id="ok" class="okmsg" hidden>Terima kasih! WhatsApp terbuka dengan pesanmu, tinggal tekan kirim.</p>
+  </form>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="js/products.js"></script>
+<script src="js/config.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>
